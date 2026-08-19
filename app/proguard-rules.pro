@@ -1,1 +1,1 @@
--keep class com.focuscolors.app.** { *; }
+-keep class com.centra.app.** { *; }

@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AppFocusColors"
+rootProject.name = "Centra"
 include(":app")

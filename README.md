@@ -106,10 +106,10 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 # ⚠️ PASO OBLIGATORIO: otorgar permiso de escala de grises
 # Este permiso NO se puede dar desde la interfaz, requiere ADB una sola vez
-adb shell pm grant com.focuscolors.app android.permission.WRITE_SECURE_SETTINGS
+adb shell pm grant com.centra.app android.permission.WRITE_SECURE_SETTINGS
 
 # Lanzar la app
-adb shell am start -n com.focuscolors.app/.MainActivity
+adb shell am start -n com.centra.app/.MainActivity
 ```
 
 ### Compilar e instalar en un solo comando
