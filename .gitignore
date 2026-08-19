@@ -1,0 +1,37 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local configuration
+local.properties
+*.keystore
+*.jks
+*.p12
+
+# Android generated / caches
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code workspace metadata
+.vscode/
+
+# OpenCode / Copilot local state
+.opencode/.cache/
+.opencode/.history/
